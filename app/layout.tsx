@@ -26,7 +26,7 @@ const dmSans = DM_Sans({
 // (and the footer) for business verification.
 const TITLE = "SendEbun — Gift like you're there";
 const DESCRIPTION =
-  "Send a real gift — a meal, a cake, a spa afternoon, a cinema night — with a video or voice note from you. They scratch to reveal it, then collect it. A product of TadecLabs Innovations, registered in Nigeria.";
+  "Send a real gift from a place they love, like dinner, a cake or a spa afternoon, with your voice on top. It arrives on WhatsApp as a prepaid voucher: they redeem it in store, or the shop delivers it. A product of TadecLabs Innovations, registered in Nigeria.";
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://ebun.com.ng"),

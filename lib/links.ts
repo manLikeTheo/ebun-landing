@@ -20,7 +20,9 @@ export const SEND_URL = sendUrl("hero");
  * is for (someone, an event, a team). The page's general "start" buttons
  * go here; a section about one use-case links straight into that flow.
  */
-export function appUrl(placement: "hero" | "navbar" | "final_cta"): string {
+export type AppPlacement = "hero" | "navbar" | "final_cta" | "footer" | "gifts" | "diaspora";
+
+export function appUrl(placement: AppPlacement): string {
   return `${APP_URL}/?utm_source=landing&utm_medium=web&utm_content=${placement}`;
 }
 
