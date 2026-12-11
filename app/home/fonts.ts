@@ -1,5 +1,4 @@
 import localFont from "next/font/local";
-import { Figtree } from "next/font/google";
 
 /**
  * Display face for the giant headlines. Self-hosted (Plus Jakarta Sans 800,
@@ -19,8 +18,8 @@ export const yellowtail = localFont({
 });
 
 /** Body face for everything else on the landing page. */
-export const figtree = Figtree({
-  subsets: ["latin", "latin-ext"],
+export const figtree = localFont({
+  src: [{ path: "./fonts/figtree-wght.woff2", weight: "300 900", style: "normal" }],
   variable: "--font-figtree",
   display: "swap",
 });
