@@ -8,13 +8,13 @@
  * cancellations need a different product.
  */
 export const PARTNER_TYPES = [
-  { id: "restaurant", name: "Restaurant or kitchen", gifts: "Meals, dinner for two" },
-  { id: "bakery", name: "Bakery or dessert maker", gifts: "Cakes, pastries, treat boxes" },
+  { id: "experience", name: "Experiences", gifts: "Paint & sip, cinema, games, day outs" },
   { id: "spa", name: "Spa, salon or barber", gifts: "Massages, nails, grooming" },
-  { id: "experience", name: "Cinema or experience", gifts: "Movie nights, paint & sip, games" },
-  { id: "florist", name: "Florist or gift shop", gifts: "Flowers, keepsakes" },
-  { id: "hamper", name: "Groceries or hampers", gifts: "Care packages, festive hampers" },
+  { id: "hamper", name: "Gift packages or hampers", gifts: "Care packages, festive hampers" },
+  { id: "florist", name: "Florist or keepsakes", gifts: "Flowers, keepsakes" },
   { id: "hotel", name: "Hotel or resort", gifts: "Staycations, day passes" },
+  { id: "bakery", name: "Treats", gifts: "Cakes, pastries, treat boxes" },
+  { id: "restaurant", name: "Dining", gifts: "Dinner for two" },
   { id: "other", name: "Something else", gifts: "Tell us what you offer" },
 ] as const;
 
