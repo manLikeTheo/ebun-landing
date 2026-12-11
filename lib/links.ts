@@ -45,6 +45,18 @@ export function eventStartUrl(placement: "weddings" = "weddings"): string {
 export const APP_OPEN = process.env.NEXT_PUBLIC_APP_OPEN === "true";
 
 /**
+ * Whether "Become a partner" goes to the app's online sign-up
+ * (/partners/join). Set NEXT_PUBLIC_PARTNER_SIGNUP=true on Vercel, and
+ * redeploy, only once the app has PARTNER_SELF_SERVE=true: until then
+ * that page is a 404, so the button keeps opening the partner form here.
+ */
+export const PARTNER_SIGNUP_OPEN = process.env.NEXT_PUBLIC_PARTNER_SIGNUP === "true";
+
+export function partnerJoinUrl(placement: "navbar" | "menu" | "footer"): string {
+  return `${APP_URL}/partners/join?utm_source=landing&utm_medium=web&utm_content=${placement}`;
+}
+
+/**
  * "Become a vendor" opens a WhatsApp chat with SendEbun, the message
  * already written. While vendors are signed one by one, a conversation
  * converts better than a form — and it lands where the vendor's private
@@ -57,7 +69,7 @@ export function vendorWhatsAppUrl(): string {
     "",
     "Business name: ",
     "Area / address: ",
-    "What we offer (food, pampering, experiences…): ",
+    "What we offer (experiences, pampering, gift packages…): ",
   ].join("\n");
   return `https://wa.me/${digits}?text=${encodeURIComponent(text)}`;
 }

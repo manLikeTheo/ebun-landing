@@ -151,7 +151,7 @@ export default function Landing() {
                 <button type="button" onClick={goBusiness} style={{ background: "#E4DBFB" }}>
                   For business
                 </button>
-                <PartnerButton className="lk-partner">Become a partner</PartnerButton>
+                <PartnerButton className="lk-partner" placement="navbar">Become a partner</PartnerButton>
               </div>
               <div className="rt">
                 <button type="button" className="menu" aria-label="Menu" aria-expanded={menu} onClick={() => setMenu((o) => !o)}>
@@ -184,7 +184,7 @@ export default function Landing() {
                 <button type="button" onClick={goBusiness}>
                   For business
                 </button>
-                <PartnerButton>Become a partner</PartnerButton>
+                <PartnerButton placement="menu">Become a partner</PartnerButton>
                 <a href="#faq" onClick={() => setMenu(false)}>
                   Questions
                 </a>
@@ -528,7 +528,7 @@ export default function Landing() {
             <nav aria-label="Company">
               <span>Company</span>
               <a href={companyStartUrl("corporate")}>SendEbun for business</a>
-              <PartnerButton>Become a partner</PartnerButton>
+              <PartnerButton placement="footer">Become a partner</PartnerButton>
               <a href="#faq">FAQ</a>
               <a href="/survey">Survey</a>
             </nav>

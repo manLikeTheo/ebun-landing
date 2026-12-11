@@ -92,12 +92,12 @@ export const PERSONAL: Copy = {
   s2PhoneSub: "From checked partners",
   bubbles: [
     { t: "Spas", x: "-1%", y: "-20px", s: "230px", bg: "#03432A", c: "#FFFFFF" },
-    { t: "Bakeries", x: "13%", y: "120px", s: "150px", bg: "#FBD9E1", c: "#03432A" },
+    { t: "Flowers", x: "13%", y: "120px", s: "150px", bg: "#FBD9E1", c: "#03432A" },
     { t: "Gift boxes", x: "15%", y: "-10px", s: "170px", bg: "#F9A602", c: "#03432A", dashed: true },
     { t: "New mum care", x: "27%", y: "40px", s: "200px", bg: "#D9EAFB", c: "#03432A", dashed: true },
     { t: "Care packs", x: "59%", y: "30px", s: "200px", bg: "#E4DBFB", c: "#03432A", dashed: true },
-    { t: "Restaurants", x: "72.5%", y: "-26px", s: "190px", bg: "#7EE3A0", c: "#03432A" },
-    { t: "Cake shops", x: "74%", y: "150px", s: "140px", bg: "#FFFFFF", c: "#03432A" },
+    { t: "Experiences", x: "72.5%", y: "-26px", s: "190px", bg: "#7EE3A0", c: "#03432A" },
+    { t: "Date nights", x: "74%", y: "150px", s: "140px", bg: "#FFFFFF", c: "#03432A" },
     { t: "Pamper sets", x: "86%", y: "10px", s: "220px", bg: "#FFE3C9", c: "#03432A" },
   ],
   typed: "Spa afternoon for Mum",
@@ -143,7 +143,7 @@ export const PERSONAL: Copy = {
     { t: "Team rewards", img: ST.phone },
   ],
   faqs: [
-    { q: "How do you choose partners?", a: "We check every partner ourselves before they can sell on SendEbun, from spas to bakeries." },
+    { q: "How do you choose partners?", a: "We check every partner ourselves before they can sell on SendEbun, from spas to experience studios." },
     { q: "When does the partner get paid?", a: "Only after your gift is redeemed. Until then, your money is held safely." },
     { q: "What if something goes wrong?", a: "Message us on WhatsApp and a real person answers. If the gift isn’t redeemed in 30 days, you get your money back." },
     { q: "Is this a gift card?", a: "No. You pick the exact gift. The voucher is just how it travels to them." },
@@ -216,7 +216,7 @@ export const BUSINESS: Copy = {
     { t: "Team wins", img: ST.spa },
   ],
   faqs: [
-    { q: "How do you choose partners?", a: "We check every partner ourselves before they can sell on SendEbun, from spas to bakeries." },
+    { q: "How do you choose partners?", a: "We check every partner ourselves before they can sell on SendEbun, from spas to experience studios." },
     { q: "When does the partner get paid?", a: "Only after each gift is redeemed. Until then, the money is held safely." },
     { q: "How are we invoiced?", a: "One invoice for every gift in the campaign." },
     { q: "What happens to gifts nobody uses?", a: "Unredeemed value is credited back to you." },
