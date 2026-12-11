@@ -1,22 +1,24 @@
 import type { Metadata } from "next";
-import { Cormorant_Garamond, DM_Sans } from "next/font/google";
+import localFont from "next/font/local";
 import "../brand/tokens.css";
 import "./globals.css";
 import { Analytics } from "@vercel/analytics/next";
 
-const cormorant = Cormorant_Garamond({
-  subsets: ["latin"],
-  weight: ["300", "400", "500", "600"],
-  style: ["normal", "italic"],
+// Self-hosted (OFL variable fonts) so builds never depend on reaching Google Fonts.
+const cormorant = localFont({
+  src: [
+    { path: "./fonts/cormorant-garamond-wght.woff2", weight: "300 700", style: "normal" },
+    { path: "./fonts/cormorant-garamond-wght-italic.woff2", weight: "300 700", style: "italic" },
+  ],
   variable: "--font-cormorant",
   display: "swap",
 });
 
-const dmSans = DM_Sans({
-  // latin-ext covers Yoruba letters with dots and tone marks (Ẹ̀bùn).
-  subsets: ["latin", "latin-ext"],
-  weight: ["300", "400", "500", "600", "700", "800"],
-  style: ["normal", "italic"],
+const dmSans = localFont({
+  src: [
+    { path: "./fonts/dm-sans-wght.woff2", weight: "100 1000", style: "normal" },
+    { path: "./fonts/dm-sans-wght-italic.woff2", weight: "100 1000", style: "italic" },
+  ],
   variable: "--font-dm-sans",
   display: "swap",
 });
