@@ -398,6 +398,10 @@ to{opacity:1;transform:none}
 .gp .rt .ic{width:52px;height:52px}
 .gp .rt .go{height:52px;padding:0 24px;font-size:17px}
 .gp .hero-tog{top:clamp(100px,13.5vh,124px)}
+/* Keep the top-left theme bubbles in a clear lane below the toggle (toggle top + 56px pill + 28px gap). */
+.gp .th .a1{left:15%;top:max(19.5%,calc(clamp(100px,13.5vh,124px) + 84px))}
+.gp .th .p1{left:calc(15% + min(96px,10.5vh));top:calc(max(19.5%,calc(clamp(100px,13.5vh,124px) + 84px)) - 6px)}
+.gp .th .o1{left:calc(15% - min(84px,9.3vh) - 6px);top:calc(max(19.5%,calc(clamp(100px,13.5vh,124px) + 84px)) + 30px)}
 }
 /* Tablet: links fold into the menu button; same glass buttons and pill. */
 @media (max-width:1100px){
