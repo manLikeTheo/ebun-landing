@@ -192,7 +192,10 @@ export default function Landing() {
             )}
           </header>
 
-          <div className="bw hero-tog" role="radiogroup" aria-label="Personal or business">
+          <div className="hero-tog">
+          <div className="bw" role="radiogroup" aria-label="Personal or business">
+            {/* Sliding thumb behind the chosen side. */}
+            <span className={p ? "pt-k" : "pt-k b"} aria-hidden="true" />
             <button type="button" role="radio" aria-checked={p} className={p ? "on" : "off"} onClick={() => switchTo("personal")}>
               Personal
             </button>
@@ -202,6 +205,7 @@ export default function Landing() {
             <button type="button" role="radio" aria-checked={!p} className={p ? "off" : "on"} onClick={() => switchTo("business")}>
               For business
             </button>
+          </div>
           </div>
 
           <div className="hh" aria-hidden="true">
